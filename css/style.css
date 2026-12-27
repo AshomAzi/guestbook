@@ -183,7 +183,6 @@ main .about .me .lock-role {
 }
 
 .socials {
-    background-color: var(--background-color);
     padding: 40px 20px;
 }
 
@@ -199,7 +198,7 @@ main .about .me .lock-role {
 }
 
 .socials .social div {
-    background-color: var(--text-background-color);
+    background-color: var(--background-color);
     padding: 20px;
     border-radius: 20px;
     display: flex;
@@ -217,7 +216,15 @@ main .about .me .lock-role {
 }
 
 .about-me {
+    background-color: var(--body-color);
+    margin-top: 50px;
+}
+
+.about-me .laboratory {
+    background-color: var(--background-color);
     padding: 40px 20px;
+    border-radius: 30px;
+
 }
 
 .about-me h2 {
@@ -228,6 +235,18 @@ main .about .me .lock-role {
     line-height: 1.5em;
     max-width: 600px;
     margin: 0 auto;
+}
+
+.about-me .languages {
+    margin-top: 20px;
+}   
+
+.about-me .languages .langs{
+    display: inline;
+    margin: 0 10px 0 0;
+    background-color: var(--text-background-color);
+    padding: 5px 10px;
+    border-radius: 20px;
 }
 
 

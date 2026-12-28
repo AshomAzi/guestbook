@@ -318,12 +318,16 @@ main .about .me .lock-role {
     margin-bottom: 5px;
 }
 
-.guestbook .messages .message {
-    /* margin-top: 10px;
-    padding: 20px;
-    background-color: var(--text-background-color);
-    width: 100%; */
-} 
+.guestbook .messages .message .user-sent .time {
+    opacity: 0.5;
+}
+
+footer {
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
 
 

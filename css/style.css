@@ -49,8 +49,8 @@ p {
 
 svg {
     fill: var(--text-color);
-    width: 25px;
-    height: 25px;
+    width: 2em;
+    height: 2em;
 }
 
 body {
@@ -168,6 +168,8 @@ main .about h1 {
 
 main .about p {
     margin-top: 10px;
+    padding: 10px 0;
+    max-width: 100%;
 }
 
 main .about .me {
@@ -241,9 +243,9 @@ main .about .me .lock-role {
 
 .about-me .languages {
     margin-top: 20px;
-}   
+}
 
-.langs{
+.langs {
     display: inline;
     margin: 0 10px 0 0;
     background-color: var(--text-background-color);
@@ -258,13 +260,11 @@ main .about .me .lock-role {
     margin-top: 50px;
 }
 
-.guestbook .form .head-low {
+.guestbook .form .head-low .head {
     display: flex;
     justify-content: space-between;
-}
-
-.guestbook .form .head-low .head {
-    width: 230px;
+    align-items: flex-start;
+    margin-bottom: -5px;
 }
 
 .guestbook .form .head-low h2 {
@@ -275,7 +275,8 @@ main .about .me .lock-role {
     margin-top: 10px;
 }
 
-.guestbook form input, .guestbook form textarea {
+.guestbook form input,
+.guestbook form textarea {
     background: none;
     border: 1px solid var(--text-color);
     outline: none;
@@ -328,6 +329,29 @@ footer {
     justify-content: space-between;
     align-items: center;
 }
+
+@media (width >=447px) {
+
+    .about .cont {
+        padding: 10px 1.5rem;
+    }
+}
+
+@media (width >=490px) {
+    .pic {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (width >=530px) {
+    body {
+        background-color: red;
+    }
+}
+
 
 
 
